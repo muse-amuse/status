@@ -4,16 +4,16 @@
     "url": "https://punchagan.muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/punchagan.muse-amuse.in.ico",
     "slug": "noetic-nought",
-    "status": "down",
-    "uptime": "99.34%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "98.94%",
-    "uptimeMonth": "99.06%",
-    "uptimeYear": "97.74%",
+    "status": "up",
+    "uptime": "99.31%",
+    "uptimeDay": "64.27%",
+    "uptimeWeek": "93.84%",
+    "uptimeMonth": "97.89%",
+    "uptimeYear": "97.64%",
     "time": 829,
-    "timeDay": 801,
-    "timeWeek": 655,
-    "timeMonth": 663,
+    "timeDay": 779,
+    "timeWeek": 667,
+    "timeMonth": 666,
     "timeYear": 799,
     "dailyMinutesDown": {
       "2025-11-30": 197,
@@ -54,7 +54,7 @@
       "2026-10-20": 261,
       "2026-11-05": 303,
       "2026-11-26": 106,
-      "2026-11-29": 1
+      "2026-11-29": 514
     }
   },
   {
@@ -62,16 +62,16 @@
     "url": "https://baali.muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/baali.muse-amuse.in.ico",
     "slug": "baali",
-    "status": "down",
-    "uptime": "99.34%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "98.94%",
-    "uptimeMonth": "99.07%",
-    "uptimeYear": "97.74%",
+    "status": "up",
+    "uptime": "99.32%",
+    "uptimeDay": "64.28%",
+    "uptimeWeek": "93.85%",
+    "uptimeMonth": "97.89%",
+    "uptimeYear": "97.65%",
     "time": 655,
-    "timeDay": 776,
-    "timeWeek": 678,
-    "timeMonth": 657,
+    "timeDay": 840,
+    "timeWeek": 707,
+    "timeMonth": 664,
     "timeYear": 653,
     "dailyMinutesDown": {
       "2025-11-30": 198,
@@ -111,7 +111,7 @@
       "2026-10-20": 261,
       "2026-11-05": 303,
       "2026-11-26": 106,
-      "2026-11-29": 1
+      "2026-11-29": 514
     }
   },
   {
@@ -119,16 +119,16 @@
     "url": "https://muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/muse-amuse.in.ico",
     "slug": "muse-amuse-in-home-page",
-    "status": "down",
-    "uptime": "99.37%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.87%",
+    "status": "up",
+    "uptime": "99.35%",
+    "uptimeDay": "64.30%",
+    "uptimeWeek": "94.90%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "97.78%",
     "time": 380,
-    "timeDay": 465,
-    "timeWeek": 369,
-    "timeMonth": 373,
+    "timeDay": 488,
+    "timeWeek": 387,
+    "timeMonth": 377,
     "timeYear": 378,
     "dailyMinutesDown": {
       "2025-11-30": 198,
@@ -165,7 +165,7 @@
       "2026-09-29": 270,
       "2026-10-21": 628,
       "2026-10-20": 261,
-      "2026-11-29": 1
+      "2026-11-29": 514
     }
   },
   {
@@ -173,16 +173,16 @@
     "url": "http://kadambarid.in",
     "icon": "https://icons.duckduckgo.com/ip3/kadambarid.in.ico",
     "slug": "kd-home",
-    "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.98%",
+    "status": "up",
+    "uptime": "99.22%",
+    "uptimeDay": "64.31%",
+    "uptimeWeek": "94.90%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "97.88%",
     "time": 1050,
-    "timeDay": 1193,
-    "timeWeek": 972,
-    "timeMonth": 948,
+    "timeDay": 1160,
+    "timeWeek": 991,
+    "timeMonth": 953,
     "timeYear": 1008,
     "dailyMinutesDown": {
       "2025-11-30": 198,
@@ -220,7 +220,7 @@
       "2026-09-29": 270,
       "2026-10-21": 628,
       "2026-10-20": 260,
-      "2026-11-29": 1
+      "2026-11-29": 514
     }
   },
   {
@@ -228,16 +228,16 @@
     "url": "https://unframed.in",
     "icon": "https://icons.duckduckgo.com/ip3/unframed.in.ico",
     "slug": "unframed",
-    "status": "down",
-    "uptime": "99.43%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.20%",
-    "time": 499,
-    "timeDay": 528,
-    "timeWeek": 449,
-    "timeMonth": 454,
+    "status": "up",
+    "uptime": "99.41%",
+    "uptimeDay": "64.32%",
+    "uptimeWeek": "94.90%",
+    "uptimeMonth": "98.83%",
+    "uptimeYear": "98.11%",
+    "time": 500,
+    "timeDay": 557,
+    "timeWeek": 466,
+    "timeMonth": 459,
     "timeYear": 474,
     "dailyMinutesDown": {
       "2025-11-30": 198,
@@ -272,7 +272,7 @@
       "2026-09-29": 269,
       "2026-10-21": 628,
       "2026-10-20": 260,
-      "2026-11-29": 0
+      "2026-11-29": 514
     }
   }
 ]
