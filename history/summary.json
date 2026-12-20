@@ -4,16 +4,16 @@
     "url": "https://punchagan.muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/punchagan.muse-amuse.in.ico",
     "slug": "noetic-nought",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.58%",
     "uptimeYear": "97.74%",
     "time": 821,
     "timeDay": 626,
-    "timeWeek": 668,
-    "timeMonth": 666,
+    "timeWeek": 646,
+    "timeMonth": 671,
     "timeYear": 780,
     "dailyMinutesDown": {
       "2026-01-16": 27,
@@ -52,7 +52,8 @@
       "2026-10-20": 261,
       "2026-11-05": 303,
       "2026-11-26": 106,
-      "2026-11-29": 514
+      "2026-11-29": 514,
+      "2026-12-20": 1
     }
   },
   {
@@ -60,16 +61,16 @@
     "url": "https://baali.muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/baali.muse-amuse.in.ico",
     "slug": "baali",
-    "status": "up",
+    "status": "down",
     "uptime": "99.33%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.58%",
     "uptimeYear": "97.74%",
     "time": 657,
     "timeDay": 662,
-    "timeWeek": 659,
-    "timeMonth": 663,
+    "timeWeek": 635,
+    "timeMonth": 669,
     "timeYear": 651,
     "dailyMinutesDown": {
       "2026-01-24": 53,
@@ -107,7 +108,8 @@
       "2026-10-20": 261,
       "2026-11-05": 303,
       "2026-11-26": 106,
-      "2026-11-29": 514
+      "2026-11-29": 514,
+      "2026-12-20": 1
     }
   },
   {
@@ -115,16 +117,16 @@
     "url": "https://muse-amuse.in",
     "icon": "https://icons.duckduckgo.com/ip3/muse-amuse.in.ico",
     "slug": "muse-amuse-in-home-page",
-    "status": "up",
+    "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.83%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "98.82%",
     "uptimeYear": "97.87%",
-    "time": 380,
+    "time": 381,
     "timeDay": 352,
-    "timeWeek": 372,
-    "timeMonth": 374,
+    "timeWeek": 359,
+    "timeMonth": 377,
     "timeYear": 376,
     "dailyMinutesDown": {
       "2026-01-24": 54,
@@ -159,7 +161,8 @@
       "2026-09-29": 270,
       "2026-10-21": 628,
       "2026-10-20": 261,
-      "2026-11-29": 514
+      "2026-11-29": 514,
+      "2026-12-20": 1
     }
   },
   {
@@ -167,16 +170,16 @@
     "url": "http://kadambarid.in",
     "icon": "https://icons.duckduckgo.com/ip3/kadambarid.in.ico",
     "slug": "kd-home",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.83%",
     "uptimeYear": "97.98%",
     "time": 1048,
     "timeDay": 1036,
-    "timeWeek": 989,
-    "timeMonth": 950,
+    "timeWeek": 960,
+    "timeMonth": 958,
     "timeYear": 1002,
     "dailyMinutesDown": {
       "2025-12-26": 458,
@@ -212,7 +215,8 @@
       "2026-09-29": 270,
       "2026-10-21": 628,
       "2026-10-20": 260,
-      "2026-11-29": 514
+      "2026-11-29": 514,
+      "2026-12-20": 1
     }
   },
   {
@@ -220,16 +224,16 @@
     "url": "https://unframed.in",
     "icon": "https://icons.duckduckgo.com/ip3/unframed.in.ico",
     "slug": "unframed",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.83%",
     "uptimeYear": "98.20%",
     "time": 498,
     "timeDay": 424,
-    "timeWeek": 441,
-    "timeMonth": 444,
+    "timeWeek": 426,
+    "timeMonth": 445,
     "timeYear": 471,
     "dailyMinutesDown": {
       "2026-01-08": 15,
@@ -262,7 +266,8 @@
       "2026-09-29": 269,
       "2026-10-21": 628,
       "2026-10-20": 260,
-      "2026-11-29": 514
+      "2026-11-29": 514,
+      "2026-12-20": 0
     }
   }
 ]
