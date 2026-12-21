@@ -29,6 +29,9 @@ status-website:
       href: https://github.com/$OWNER/$REPO
 
 
+# The uptime checks are started every 10 minutes by cron-job.org, configured
+# in https://github.com/punchagan/crons: GitHub's own schedule managed about
+# 3 runs a day. The uptime schedule here is only a fallback, in case that stops.
 workflowSchedule:
   graphs: "0 0 * * *"
   responseTime: "0 23 * * *"
@@ -36,6 +39,6 @@ workflowSchedule:
   summary: "0 0 * * *"
   updateTemplate: "0 0 * * *"
   updates: "0 3 * * *"
-  uptime: "4,14,24,34,44,54 * * * *"
+  uptime: "0 */6 * * *"
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
