@@ -13,7 +13,7 @@
     "time": 818,
     "timeDay": 629,
     "timeWeek": 621,
-    "timeMonth": 653,
+    "timeMonth": 657,
     "timeYear": 776,
     "dailyMinutesDown": {
       "2026-01-16": 27,
@@ -71,7 +71,7 @@
     "time": 657,
     "timeDay": 647,
     "timeWeek": 644,
-    "timeMonth": 672,
+    "timeMonth": 676,
     "timeYear": 651,
     "dailyMinutesDown": {
       "2026-01-24": 53,
@@ -128,7 +128,7 @@
     "time": 380,
     "timeDay": 356,
     "timeWeek": 358,
-    "timeMonth": 377,
+    "timeMonth": 380,
     "timeYear": 376,
     "dailyMinutesDown": {
       "2026-01-24": 54,
@@ -173,16 +173,16 @@
     "url": "http://kadambarid.in",
     "icon": "https://icons.duckduckgo.com/ip3/kadambarid.in.ico",
     "slug": "kd-home",
-    "status": "up",
+    "status": "down",
     "uptime": "99.22%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "95.57%",
     "uptimeMonth": "97.81%",
     "uptimeYear": "97.90%",
     "time": 1046,
     "timeDay": 847,
     "timeWeek": 905,
-    "timeMonth": 946,
+    "timeMonth": 954,
     "timeYear": 999,
     "dailyMinutesDown": {
       "2025-12-26": 458,
@@ -219,7 +219,8 @@
       "2026-10-20": 260,
       "2026-11-29": 514,
       "2026-12-21": 313,
-      "2026-12-20": 134
+      "2026-12-20": 134,
+      "2026-12-25": 0
     }
   },
   {
@@ -236,7 +237,7 @@
     "time": 498,
     "timeDay": 406,
     "timeWeek": 426,
-    "timeMonth": 444,
+    "timeMonth": 446,
     "timeYear": 470,
     "dailyMinutesDown": {
       "2026-01-08": 15,
