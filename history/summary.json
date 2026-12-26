@@ -173,15 +173,15 @@
     "url": "http://kadambarid.in",
     "icon": "https://icons.duckduckgo.com/ip3/kadambarid.in.ico",
     "slug": "kd-home",
-    "status": "down",
+    "status": "up",
     "uptime": "99.18%",
-    "uptimeDay": "47.76%",
-    "uptimeWeek": "88.11%",
-    "uptimeMonth": "96.09%",
+    "uptimeDay": "46.49%",
+    "uptimeWeek": "87.93%",
+    "uptimeMonth": "96.05%",
     "uptimeYear": "97.89%",
     "time": 1049,
-    "timeDay": 1156,
-    "timeWeek": 1049,
+    "timeDay": 1140,
+    "timeWeek": 1047,
     "timeMonth": 1002,
     "timeYear": 1003,
     "dailyMinutesDown": {
@@ -220,7 +220,7 @@
       "2026-12-21": 313,
       "2026-12-20": 134,
       "2026-12-25": 694,
-      "2026-12-26": 60
+      "2026-12-26": 78
     }
   },
   {
